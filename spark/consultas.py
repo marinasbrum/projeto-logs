@@ -100,6 +100,13 @@ def main():
     df = ler_logs(spark, args.entrada)
     saida = args.saida.rstrip("/")
 
+    # Com mais de uma consulta, o DataFrame fica em memória depois da primeira leitura
+    # e as seguintes não leem o CSV de novo (ideia do código do colega de grupo).
+    # Com uma consulta só, como na medição da Q2, nada muda.
+    usar_cache = len(consultas) > 1
+    if usar_cache:
+        df.cache()
+
     for q in consultas:
         destino = "%s/%s" % (saida, q)
         if q == "q1":
@@ -114,6 +121,8 @@ def main():
                 mostrar(q, resultado, ordenar=(q != "q5"))
         print("%s gravada em %s" % (q.upper(), destino))
 
+    if usar_cache:
+        df.unpersist()
     spark.stop()
 
 
