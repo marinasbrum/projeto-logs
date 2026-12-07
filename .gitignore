@@ -1,0 +1,5 @@
+dados/logs_10k.csv
+dados/logs_1m.csv
+dados/logs_10m.csv
+hadoop/build/
+hadoop/logs-mr.jar
