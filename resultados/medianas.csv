@@ -1,0 +1,7 @@
+framework,base,paralelismo,n,mediana_s,min_s,max_s
+hadoop,10k,padrao,3,34.7,32.7,39.24
+spark,10k,padrao,3,35.81,35.5,43.62
+hadoop,1m,padrao,3,36.74,36.72,36.9
+spark,1m,padrao,3,36.2,36.0,36.44
+hadoop,10m,padrao,3,50.81,49.91,51.93
+spark,10m,padrao,3,42.0,41.89,43.02

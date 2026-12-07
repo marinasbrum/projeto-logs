@@ -18,3 +18,29 @@ spark | base 1m | paralelismo padrao | execução 3: 36.44 s [ok]  (log: resulta
 >> hadoop jar /home/aluno/projeto-logs/hadoop/logs-mr.jar Q2PorIP -D yarn.app.mapreduce.am.resource.mb=1024 -D yarn.app.mapreduce.am.command-opts=-Xmx300m -D mapreduce.map.java.opts=-Xmx300m -D mapreduce.reduce.java.opts=-Xmx300m -D mapreduce.task.io.sort.mb=50 /dados/logs/logs_10m.csv /dados/saida/medicao/hadoop_10m_ppadrao
 hadoop | base 10m | paralelismo padrao | execução 1: 49.91 s [ok]  (log: resultados/logs_execucao/hadoop_10m_ppadrao_exec1.log)
 hadoop | base 10m | paralelismo padrao | execução 2: 50.81 s [ok]  (log: resultados/logs_execucao/hadoop_10m_ppadrao_exec2.log)
+hadoop | base 10m | paralelismo padrao | execução 3: 51.93 s [ok]  (log: resultados/logs_execucao/hadoop_10m_ppadrao_exec3.log)
+>> spark-submit --master yarn --executor-memory 512m --driver-memory 512m /home/aluno/projeto-logs/spark/consultas.py hdfs://master:9000/dados/logs/logs_10m.csv hdfs://master:9000/dados/saida/medicao/spark_10m_ppadrao --consultas q2
+spark | base 10m | paralelismo padrao | execução 1: 43.02 s [ok]  (log: resultados/logs_execucao/spark_10m_ppadrao_exec1.log)
+spark | base 10m | paralelismo padrao | execução 2: 42.00 s [ok]  (log: resultados/logs_execucao/spark_10m_ppadrao_exec2.log)
+spark | base 10m | paralelismo padrao | execução 3: 41.89 s [ok]  (log: resultados/logs_execucao/spark_10m_ppadrao_exec3.log)
+### Q2 — tempo por volume de dados (paralelismo padrão do ambiente)
+
+| Framework | Registros | Paralelismo | Execução 1 (s) | Execução 2 (s) | Execução 3 (s) | Mediana (s) |
+|---|---|---|---|---|---|---|
+| Hadoop | 10 mil | padrao | 39,24 | 34,70 | 32,70 | 34,70 |
+| Spark | 10 mil | padrao | 43,62 | 35,50 | 35,81 | 35,81 |
+| Hadoop | 1 milhão | padrao | 36,72 | 36,90 | 36,74 | 36,74 |
+| Spark | 1 milhão | padrao | 36,00 | 36,20 | 36,44 | 36,20 |
+| Hadoop | 10 milhões | padrao | 49,91 | 50,81 | 51,93 | 50,81 |
+| Spark | 10 milhões | padrao | 43,02 | 42,00 | 41,89 | 42,00 |
+
+Salvo em resultados/tabela_tempos.md e resultados/medianas.csv
+>> hadoop jar /home/aluno/projeto-logs/hadoop/logs-mr.jar Q2PorIP -D yarn.app.mapreduce.am.resource.mb=1024 -D yarn.app.mapreduce.am.command-opts=-Xmx300m -D mapreduce.map.java.opts=-Xmx300m -D mapreduce.reduce.java.opts=-Xmx300m -D mapreduce.task.io.sort.mb=50 -D mapreduce.job.running.map.limit=1 -D mapreduce.job.running.reduce.limit=1 /dados/logs/logs_10m.csv /dados/saida/medicao/hadoop_10m_p1
+hadoop | base 10m | paralelismo 1 | execução 1: 76.96 s [ok]  (log: resultados/logs_execucao/hadoop_10m_p1_exec1.log)
+hadoop | base 10m | paralelismo 1 | execução 2: 80.72 s [ok]  (log: resultados/logs_execucao/hadoop_10m_p1_exec2.log)
+hadoop | base 10m | paralelismo 1 | execução 3: 82.87 s [ok]  (log: resultados/logs_execucao/hadoop_10m_p1_exec3.log)
+>> spark-submit --master yarn --num-executors 1 --executor-cores 1 --conf spark.dynamicAllocation.enabled=false --executor-memory 512m --driver-memory 512m /home/aluno/projeto-logs/spark/consultas.py hdfs://master:9000/dados/logs/logs_10m.csv hdfs://master:9000/dados/saida/medicao/spark_10m_p1 --consultas q2
+spark | base 10m | paralelismo 1 | execução 1: 47.54 s [ok]  (log: resultados/logs_execucao/spark_10m_p1_exec1.log)
+spark | base 10m | paralelismo 1 | execução 2: 48.71 s [ok]  (log: resultados/logs_execucao/spark_10m_p1_exec2.log)
+spark | base 10m | paralelismo 1 | execução 3: 47.77 s [ok]  (log: resultados/logs_execucao/spark_10m_p1_exec3.log)
+>> hadoop jar /home/aluno/projeto-logs/hadoop/logs-mr.jar Q2PorIP -D yarn.app.mapreduce.am.resource.mb=1024 -D yarn.app.mapreduce.am.command-opts=-Xmx300m -D mapreduce.map.java.opts=-Xmx300m -D mapreduce.reduce.java.opts=-Xmx300m -D mapreduce.task.io.sort.mb=50 -D mapreduce.job.running.map.limit=2 -D mapreduce.job.running.reduce.limit=2 /dados/logs/logs_10m.csv /dados/saida/medicao/hadoop_10m_p2

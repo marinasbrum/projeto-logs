@@ -1,0 +1,11 @@
+2026-12-07 03:13:21,355 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master/10.1.85.79:8032
+2026-12-07 03:13:21,972 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/aluno/.staging/job_1796611603152_0025
+2026-12-07 03:13:22,460 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-07 03:13:22,611 INFO mapreduce.JobSubmitter: number of splits:4
+2026-12-07 03:13:23,052 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796611603152_0025
+2026-12-07 03:13:23,052 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-07 03:13:23,329 INFO conf.Configuration: resource-types.xml not found
+2026-12-07 03:13:23,330 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-07 03:13:23,448 INFO impl.YarnClientImpl: Submitted application application_1796611603152_0025
+2026-12-07 03:13:23,551 INFO mapreduce.Job: The url to track the job: http://master:8088/proxy/application_1796611603152_0025/
+2026-12-07 03:13:23,551 INFO mapreduce.Job: Running job: job_1796611603152_0025
