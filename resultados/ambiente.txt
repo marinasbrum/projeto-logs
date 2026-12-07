@@ -1,20 +1,20 @@
-# Ambiente de execução — 2026-12-07 01:34
+# Ambiente de execução — 2026-12-07 02:50
 
 ## Recursos físicos do master (nó onde os comandos rodam)
 hostname: master
-nproc (núcleos visíveis): 4
-model name	: Intel(R) Core(TM) i5-2310 CPU @ 2.90GHz
+nproc (núcleos visíveis): 8
+model name	: Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.2Gi       9.7Gi       2.0Mi       3.7Gi        13Gi
-Swap:          4.0Gi          0B       4.0Gi
+Mem:            15Gi       2.0Gi       9.3Gi        26Mi       4.2Gi        13Gi
+Swap:          4.0Gi       0.0Ki       4.0Gi
 limite de CPU do container (cgroup): 100000 100000
 limite de memória do container (cgroup): 1610612736
 
 ## Topologia: nós do cluster
 Hosts em /etc/hosts:
-  10.1.63.209	master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local	master
-  10.1.85.119 worker-2 # hadoop-xivoco
-  10.1.96.180 worker-1 # hadoop-xivoco
+  10.1.85.79	master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local	master
+  10.1.69.83 worker-2 # hadoop-xivoco
+  10.1.96.171 worker-1 # hadoop-xivoco
 Apelidos SSH (~/.ssh/config):
   master
   worker-1
@@ -27,23 +27,23 @@ Workers detectados: worker-1 worker-2
   hostname: worker-1
   nproc (núcleos visíveis): 4
                  total        used        free      shared  buff/cache   available
-  Mem:            15Gi       1.6Gi        10Gi       2.0Mi       3.9Gi        13Gi
+  Mem:            15Gi       1.6Gi       9.9Gi       2.0Mi       4.1Gi        13Gi
   cgroup cpu.max: 100000 100000
   cgroup memory.max: 1610612736
 -- worker-2
   hostname: worker-2
-  nproc (núcleos visíveis): 8
+  nproc (núcleos visíveis): 4
                  total        used        free      shared  buff/cache   available
-  Mem:            15Gi       2.6Gi       8.3Gi        26Mi       4.6Gi        12Gi
+  Mem:            15Gi       964Mi        11Gi       2.0Mi       3.5Gi        14Gi
   cgroup cpu.max: 100000 100000
   cgroup memory.max: 1610612736
 
 ## Capacidade anunciada pelo YARN em cada nó (recurso configurado)
-  Node-Id : worker-2.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:43641
-  Memory-Capacity : 8192MB
+  Node-Id : worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:46791
+  Memory-Capacity : 2048MB
   CPU-Capacity : 8 vcores
-  Node-Id : worker-1.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:37245
-  Memory-Capacity : 8192MB
+  Node-Id : worker-1.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:33901
+  Memory-Capacity : 2048MB
   CPU-Capacity : 8 vcores
 
 ## Versões
@@ -60,18 +60,18 @@ dfs.blocksize: 134217728
 dfs.replication: 3
 Configured Capacity: 235091009536 (218.95 GB)
 Live datanodes (2):
-Name: 10.1.85.119:9866 (worker-2)
-Hostname: worker-2.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local
+Name: 10.1.69.83:9866 (worker-2)
+Hostname: worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local
 Configured Capacity: 117545504768 (109.47 GB)
-Name: 10.1.96.180:9866 (worker-1)
-Hostname: worker-1.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local
+Name: 10.1.96.171:9866 (worker-1)
+Hostname: worker-1.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local
 Configured Capacity: 117545504768 (109.47 GB)
 
 ## YARN (NodeManagers = nós que executam tarefas)
 Total Nodes:2
          Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
-worker-2.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:43641	        RUNNING	worker-2.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:8042	                           0
-worker-1.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:37245	        RUNNING	worker-1.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:8042	                           0
+worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:46791	        RUNNING	worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:8042	                           0
+worker-1.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:33901	        RUNNING	worker-1.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:8042	                           0
 -- yarn-site.xml (vcores, memória, framework):
 -- mapred-site.xml (vcores, memória, framework):
   mapreduce.framework.name

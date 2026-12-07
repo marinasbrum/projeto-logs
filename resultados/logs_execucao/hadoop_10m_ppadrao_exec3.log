@@ -1,0 +1,3 @@
+2026-12-07 03:03:21,049 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master/10.1.85.79:8032
+2026-12-07 03:03:21,749 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/aluno/.staging/job_1796611603152_0015
+2026-12-07 03:03:22,233 INFO input.FileInputFormat: Total input files to process : 1

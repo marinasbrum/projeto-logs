@@ -1,112 +1,112 @@
-26/12/07 01:42:27 INFO SparkContext: Running Spark version 3.5.6
-26/12/07 01:42:27 INFO SparkContext: OS info Linux, 6.8.0-151-generic, amd64
-26/12/07 01:42:27 INFO SparkContext: Java version 17.0.20.1
-26/12/07 01:42:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-26/12/07 01:42:27 INFO ResourceUtils: ==============================================================
-26/12/07 01:42:27 INFO ResourceUtils: No custom resources configured for spark.driver.
-26/12/07 01:42:27 INFO ResourceUtils: ==============================================================
-26/12/07 01:42:27 INFO SparkContext: Submitted application: Logs - q2
-26/12/07 01:42:27 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
-26/12/07 01:42:27 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
-26/12/07 01:42:27 INFO ResourceProfileManager: Added ResourceProfile id: 0
-26/12/07 01:42:27 INFO SecurityManager: Changing view acls to: aluno
-26/12/07 01:42:27 INFO SecurityManager: Changing modify acls to: aluno
-26/12/07 01:42:27 INFO SecurityManager: Changing view acls groups to: 
-26/12/07 01:42:27 INFO SecurityManager: Changing modify acls groups to: 
-26/12/07 01:42:27 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: aluno; groups with view permissions: EMPTY; users with modify permissions: aluno; groups with modify permissions: EMPTY
-26/12/07 01:42:28 INFO Utils: Successfully started service 'sparkDriver' on port 42355.
-26/12/07 01:42:28 INFO SparkEnv: Registering MapOutputTracker
-26/12/07 01:42:28 INFO SparkEnv: Registering BlockManagerMaster
-26/12/07 01:42:28 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
-26/12/07 01:42:28 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
-26/12/07 01:42:28 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
-26/12/07 01:42:28 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-c93b7275-3ddb-4a5b-b1b7-b26c3643b832
-26/12/07 01:42:28 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
-26/12/07 01:42:28 INFO SparkEnv: Registering OutputCommitCoordinator
-26/12/07 01:42:29 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
-26/12/07 01:42:29 INFO Utils: Successfully started service 'SparkUI' on port 4040.
-26/12/07 01:42:29 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master/10.1.63.209:8032
-26/12/07 01:42:30 INFO Configuration: resource-types.xml not found
-26/12/07 01:42:30 INFO ResourceUtils: Unable to find 'resource-types.xml'.
-26/12/07 01:42:30 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (8192 MB per container)
-26/12/07 01:42:30 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
-26/12/07 01:42:30 INFO Client: Setting up container launch context for our AM
-26/12/07 01:42:30 INFO Client: Setting up the launch environment for our AM container
-26/12/07 01:42:30 INFO Client: Preparing resources for our AM container
-26/12/07 01:42:31 INFO Client: Source and destination file systems are the same. Not copying hdfs:/spark/spark-libs.zip
-26/12/07 01:42:31 INFO Client: Uploading resource file:/opt/spark/python/lib/pyspark.zip -> hdfs://master:9000/user/aluno/.sparkStaging/application_1796605538290_0024/pyspark.zip
-26/12/07 01:42:31 INFO Client: Uploading resource file:/opt/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://master:9000/user/aluno/.sparkStaging/application_1796605538290_0024/py4j-0.10.9.7-src.zip
-26/12/07 01:42:31 INFO Client: Uploading resource file:/tmp/spark-c82eff36-ca30-4cf7-91ec-a91f5c0bc5e4/__spark_conf__8160727907477800676.zip -> hdfs://master:9000/user/aluno/.sparkStaging/application_1796605538290_0024/__spark_conf__.zip
-26/12/07 01:42:31 INFO SecurityManager: Changing view acls to: aluno
-26/12/07 01:42:31 INFO SecurityManager: Changing modify acls to: aluno
-26/12/07 01:42:31 INFO SecurityManager: Changing view acls groups to: 
-26/12/07 01:42:31 INFO SecurityManager: Changing modify acls groups to: 
-26/12/07 01:42:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: aluno; groups with view permissions: EMPTY; users with modify permissions: aluno; groups with modify permissions: EMPTY
-26/12/07 01:42:31 INFO Client: Submitting application application_1796605538290_0024 to ResourceManager
-26/12/07 01:42:32 INFO YarnClientImpl: Submitted application application_1796605538290_0024
-26/12/07 01:42:33 INFO Client: Application report for application_1796605538290_0024 (state: ACCEPTED)
-26/12/07 01:42:33 INFO Client: 
+26/12/07 03:00:54 INFO SparkContext: Running Spark version 3.5.6
+26/12/07 03:00:54 INFO SparkContext: OS info Linux, 6.8.0-151-generic, amd64
+26/12/07 03:00:54 INFO SparkContext: Java version 17.0.20.1
+26/12/07 03:00:55 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/07 03:00:55 INFO ResourceUtils: ==============================================================
+26/12/07 03:00:55 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/07 03:00:55 INFO ResourceUtils: ==============================================================
+26/12/07 03:00:55 INFO SparkContext: Submitted application: Logs - q2
+26/12/07 03:00:55 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/07 03:00:55 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/07 03:00:55 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/07 03:00:55 INFO SecurityManager: Changing view acls to: aluno
+26/12/07 03:00:55 INFO SecurityManager: Changing modify acls to: aluno
+26/12/07 03:00:55 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 03:00:55 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 03:00:55 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: aluno; groups with view permissions: EMPTY; users with modify permissions: aluno; groups with modify permissions: EMPTY
+26/12/07 03:00:55 INFO Utils: Successfully started service 'sparkDriver' on port 41403.
+26/12/07 03:00:55 INFO SparkEnv: Registering MapOutputTracker
+26/12/07 03:00:55 INFO SparkEnv: Registering BlockManagerMaster
+26/12/07 03:00:55 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/07 03:00:55 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/07 03:00:56 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/07 03:00:56 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-3520d793-f8af-4902-8523-2da3d256e75a
+26/12/07 03:00:56 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/07 03:00:56 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/07 03:00:56 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/07 03:00:56 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/07 03:00:56 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master/10.1.85.79:8032
+26/12/07 03:00:57 INFO Configuration: resource-types.xml not found
+26/12/07 03:00:57 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/07 03:00:57 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (2048 MB per container)
+26/12/07 03:00:57 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/07 03:00:57 INFO Client: Setting up container launch context for our AM
+26/12/07 03:00:57 INFO Client: Setting up the launch environment for our AM container
+26/12/07 03:00:57 INFO Client: Preparing resources for our AM container
+26/12/07 03:00:57 INFO Client: Source and destination file systems are the same. Not copying hdfs:/spark/spark-libs.zip
+26/12/07 03:00:57 INFO Client: Uploading resource file:/opt/spark/python/lib/pyspark.zip -> hdfs://master:9000/user/aluno/.sparkStaging/application_1796611603152_0012/pyspark.zip
+26/12/07 03:00:58 INFO Client: Uploading resource file:/opt/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://master:9000/user/aluno/.sparkStaging/application_1796611603152_0012/py4j-0.10.9.7-src.zip
+26/12/07 03:00:58 INFO Client: Uploading resource file:/tmp/spark-852b0ba3-6d0b-4c7d-b092-6faa9a8d9550/__spark_conf__597844133719499504.zip -> hdfs://master:9000/user/aluno/.sparkStaging/application_1796611603152_0012/__spark_conf__.zip
+26/12/07 03:00:58 INFO SecurityManager: Changing view acls to: aluno
+26/12/07 03:00:58 INFO SecurityManager: Changing modify acls to: aluno
+26/12/07 03:00:58 INFO SecurityManager: Changing view acls groups to: 
+26/12/07 03:00:58 INFO SecurityManager: Changing modify acls groups to: 
+26/12/07 03:00:58 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: aluno; groups with view permissions: EMPTY; users with modify permissions: aluno; groups with modify permissions: EMPTY
+26/12/07 03:00:58 INFO Client: Submitting application application_1796611603152_0012 to ResourceManager
+26/12/07 03:00:58 INFO YarnClientImpl: Submitted application application_1796611603152_0012
+26/12/07 03:00:59 INFO Client: Application report for application_1796611603152_0012 (state: ACCEPTED)
+26/12/07 03:00:59 INFO Client: 
 	 client token: N/A
 	 diagnostics: AM container is launched, waiting for AM container to Register with RM
 	 ApplicationMaster host: N/A
 	 ApplicationMaster RPC port: -1
 	 queue: root.default
-	 start time: 1796607751990
+	 start time: 1796612458850
 	 final status: UNDEFINED
-	 tracking URL: http://master:8088/proxy/application_1796605538290_0024/
+	 tracking URL: http://master:8088/proxy/application_1796611603152_0012/
 	 user: aluno
-26/12/07 01:42:38 INFO Client: Application report for application_1796605538290_0024 (state: RUNNING)
-26/12/07 01:42:38 INFO Client: 
+26/12/07 03:01:04 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> worker-2, PROXY_URI_BASES -> http://worker-2:8088/proxy/application_1796611603152_0012), /proxy/application_1796611603152_0012
+26/12/07 03:01:04 INFO Client: Application report for application_1796611603152_0012 (state: RUNNING)
+26/12/07 03:01:04 INFO Client: 
 	 client token: N/A
 	 diagnostics: N/A
-	 ApplicationMaster host: 10.1.85.119
+	 ApplicationMaster host: 10.1.69.83
 	 ApplicationMaster RPC port: -1
 	 queue: root.default
-	 start time: 1796607751990
+	 start time: 1796612458850
 	 final status: UNDEFINED
-	 tracking URL: http://master:8088/proxy/application_1796605538290_0024/
+	 tracking URL: http://master:8088/proxy/application_1796611603152_0012/
 	 user: aluno
-26/12/07 01:42:38 INFO YarnClientSchedulerBackend: Application application_1796605538290_0024 has started running.
-26/12/07 01:42:38 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33937.
-26/12/07 01:42:38 INFO NettyBlockTransferService: Server created on master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:33937
-26/12/07 01:42:38 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
-26/12/07 01:42:38 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local, 33937, None)
-26/12/07 01:42:38 INFO BlockManagerMasterEndpoint: Registering block manager master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:33937 with 117.0 MiB RAM, BlockManagerId(driver, master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local, 33937, None)
-26/12/07 01:42:38 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local, 33937, None)
-26/12/07 01:42:38 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, master.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local, 33937, None)
-26/12/07 01:42:38 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> worker-2, PROXY_URI_BASES -> http://worker-2:8088/proxy/application_1796605538290_0024), /proxy/application_1796605538290_0024
-26/12/07 01:42:38 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:38 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
-26/12/07 01:42:44 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.1.85.119:34874) with ID 2,  ResourceProfileId 0
-26/12/07 01:42:45 INFO BlockManagerMasterEndpoint: Registering block manager worker-2.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:37303 with 117.0 MiB RAM, BlockManagerId(2, worker-2.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local, 37303, None)
-26/12/07 01:42:45 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.1.96.180:48996) with ID 1,  ResourceProfileId 0
-26/12/07 01:42:45 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
-26/12/07 01:42:45 INFO BlockManagerMasterEndpoint: Registering block manager worker-1.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local:37477 with 117.0 MiB RAM, BlockManagerId(1, worker-1.svc-job-u4g1koyvha4rzdzsaaxx.terminal-web.svc.cluster.local, 37477, None)
+26/12/07 03:01:04 INFO YarnClientSchedulerBackend: Application application_1796611603152_0012 has started running.
+26/12/07 03:01:04 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42043.
+26/12/07 03:01:04 INFO NettyBlockTransferService: Server created on master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:42043
+26/12/07 03:01:04 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/07 03:01:04 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 42043, None)
+26/12/07 03:01:04 INFO BlockManagerMasterEndpoint: Registering block manager master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:42043 with 117.0 MiB RAM, BlockManagerId(driver, master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 42043, None)
+26/12/07 03:01:04 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 42043, None)
+26/12/07 03:01:04 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, master.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 42043, None)
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:05 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/07 03:01:11 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.1.69.83:42008) with ID 1,  ResourceProfileId 0
+26/12/07 03:01:12 INFO BlockManagerMasterEndpoint: Registering block manager worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:36449 with 117.0 MiB RAM, BlockManagerId(1, worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 36449, None)
+26/12/07 03:01:12 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.1.96.171:58204) with ID 2,  ResourceProfileId 0
+26/12/07 03:01:12 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/12/07 03:01:12 INFO BlockManagerMasterEndpoint: Registering block manager worker-1.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:45183 with 117.0 MiB RAM, BlockManagerId(2, worker-1.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 45183, None)
 Q2 gravada em hdfs://master:9000/dados/saida/medicao/spark_1m_ppadrao/q2

@@ -1,23 +1,23 @@
-2026-12-07 01:36:23,251 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master/10.1.63.209:8032
-2026-12-07 01:36:24,001 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/aluno/.staging/job_1796605538290_0015
-2026-12-07 01:36:24,577 INFO input.FileInputFormat: Total input files to process : 1
-2026-12-07 01:36:24,702 INFO mapreduce.JobSubmitter: number of splits:1
-2026-12-07 01:36:25,493 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796605538290_0015
-2026-12-07 01:36:25,494 INFO mapreduce.JobSubmitter: Executing with tokens: []
-2026-12-07 01:36:25,889 INFO conf.Configuration: resource-types.xml not found
-2026-12-07 01:36:25,889 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
-2026-12-07 01:36:26,004 INFO impl.YarnClientImpl: Submitted application application_1796605538290_0015
-2026-12-07 01:36:26,036 INFO mapreduce.Job: The url to track the job: http://master:8088/proxy/application_1796605538290_0015/
-2026-12-07 01:36:26,037 INFO mapreduce.Job: Running job: job_1796605538290_0015
-2026-12-07 01:36:37,176 INFO mapreduce.Job: Job job_1796605538290_0015 running in uber mode : false
-2026-12-07 01:36:37,179 INFO mapreduce.Job:  map 0% reduce 0%
-2026-12-07 01:36:44,291 INFO mapreduce.Job:  map 100% reduce 0%
-2026-12-07 01:36:51,360 INFO mapreduce.Job:  map 100% reduce 100%
-2026-12-07 01:36:52,390 INFO mapreduce.Job: Job job_1796605538290_0015 completed successfully
-2026-12-07 01:36:52,553 INFO mapreduce.Job: Counters: 55
+2026-12-07 02:54:49,454 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at master/10.1.85.79:8032
+2026-12-07 02:54:50,221 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/aluno/.staging/job_1796611603152_0003
+2026-12-07 02:54:50,735 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-07 02:54:50,917 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-07 02:54:51,423 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796611603152_0003
+2026-12-07 02:54:51,423 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-07 02:54:51,730 INFO conf.Configuration: resource-types.xml not found
+2026-12-07 02:54:51,730 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-07 02:54:51,814 INFO impl.YarnClientImpl: Submitted application application_1796611603152_0003
+2026-12-07 02:54:51,863 INFO mapreduce.Job: The url to track the job: http://master:8088/proxy/application_1796611603152_0003/
+2026-12-07 02:54:51,863 INFO mapreduce.Job: Running job: job_1796611603152_0003
+2026-12-07 02:55:02,137 INFO mapreduce.Job: Job job_1796611603152_0003 running in uber mode : false
+2026-12-07 02:55:02,139 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-07 02:55:10,285 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-07 02:55:18,393 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-07 02:55:18,411 INFO mapreduce.Job: Job job_1796611603152_0003 completed successfully
+2026-12-07 02:55:18,573 INFO mapreduce.Job: Counters: 55
 	File System Counters
 		FILE: Number of bytes read=10286
-		FILE: Number of bytes written=656149
+		FILE: Number of bytes written=656787
 		FILE: Number of read operations=0
 		FILE: Number of large read operations=0
 		FILE: Number of write operations=0
@@ -31,14 +31,14 @@
 		Launched map tasks=1
 		Launched reduce tasks=1
 		Data-local map tasks=1
-		Total time spent by all maps in occupied slots (ms)=4835
-		Total time spent by all reduces in occupied slots (ms)=4878
-		Total time spent by all map tasks (ms)=4835
-		Total time spent by all reduce tasks (ms)=4878
-		Total vcore-milliseconds taken by all map tasks=4835
-		Total vcore-milliseconds taken by all reduce tasks=4878
-		Total megabyte-milliseconds taken by all map tasks=4951040
-		Total megabyte-milliseconds taken by all reduce tasks=4995072
+		Total time spent by all maps in occupied slots (ms)=5538
+		Total time spent by all reduces in occupied slots (ms)=5890
+		Total time spent by all map tasks (ms)=5538
+		Total time spent by all reduce tasks (ms)=5890
+		Total vcore-milliseconds taken by all map tasks=5538
+		Total vcore-milliseconds taken by all reduce tasks=5890
+		Total megabyte-milliseconds taken by all map tasks=5670912
+		Total megabyte-milliseconds taken by all reduce tasks=6031360
 	Map-Reduce Framework
 		Map input records=10001
 		Map output records=10000
@@ -55,15 +55,15 @@
 		Shuffled Maps =1
 		Failed Shuffles=0
 		Merged Map outputs=1
-		GC time elapsed (ms)=237
-		CPU time spent (ms)=1610
-		Physical memory (bytes) snapshot=413896704
-		Virtual memory (bytes) snapshot=5360087040
-		Total committed heap usage (bytes)=219009024
-		Peak Map Physical memory (bytes)=258048000
-		Peak Map Virtual memory (bytes)=2677145600
-		Peak Reduce Physical memory (bytes)=155848704
-		Peak Reduce Virtual memory (bytes)=2682941440
+		GC time elapsed (ms)=236
+		CPU time spent (ms)=1770
+		Physical memory (bytes) snapshot=363565056
+		Virtual memory (bytes) snapshot=4268335104
+		Total committed heap usage (bytes)=166596608
+		Peak Map Physical memory (bytes)=206282752
+		Peak Map Virtual memory (bytes)=2131279872
+		Peak Reduce Physical memory (bytes)=157282304
+		Peak Reduce Virtual memory (bytes)=2137055232
 	Logs
 		LINHAS_IGNORADAS=1
 	Shuffle Errors
