@@ -20,11 +20,17 @@ export PATH="$HOME/.local/bin:$PATH"
 # Outros valores: export SPARK_MASTER=local[*]  |  spark://host:7077  |  "" (padrão do spark-defaults)
 SPARK_MASTER="${SPARK_MASTER-yarn}"
 
-# Opções extras. Padrão do Spark: 512 MB por executor e no driver (os contêineres têm pouca memória).
-#   export SPARK_EXTRA=""   para usar os padrões do Spark
-#   export HADOOP_EXTRA="-D mapreduce.map.memory.mb=512 -D mapreduce.reduce.memory.mb=512"
+# Opções extras de memória. Cada contêiner do cluster tem só 1,5 GiB, então:
+#   Spark:  512 MB por executor e no driver (o mínimo que o Spark aceita é ~450 MB).
+#   Hadoop: ApplicationMaster em contêiner de 1024 MB (o padrão é 1536) e JVMs de
+#           300 MB para AM, map e reduce, com buffer de ordenação de 50 MB.
+#           Sem isso, na base de 10m os workers estouraram a memória e caíram.
+#   export SPARK_EXTRA=""  ou  export HADOOP_EXTRA=""   para usar os padrões do ambiente
 SPARK_EXTRA="${SPARK_EXTRA---executor-memory 512m --driver-memory 512m}"
-HADOOP_EXTRA="${HADOOP_EXTRA:-}"
+HADOOP_MEM="-D yarn.app.mapreduce.am.resource.mb=1024 -D yarn.app.mapreduce.am.command-opts=-Xmx300m"
+HADOOP_MEM="$HADOOP_MEM -D mapreduce.map.java.opts=-Xmx300m -D mapreduce.reduce.java.opts=-Xmx300m"
+HADOOP_MEM="$HADOOP_MEM -D mapreduce.task.io.sort.mb=50"
+HADOOP_EXTRA="${HADOOP_EXTRA-$HADOOP_MEM}"
 
 # Python usado pelo Spark no driver e nos executores
 export PYSPARK_PYTHON="${PYSPARK_PYTHON:-python3}"
