@@ -111,3 +111,4 @@
 26/12/07 03:23:01 INFO BlockManagerMasterEndpoint: Registering block manager worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:42893 with 117.0 MiB RAM, BlockManagerId(1, worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 42893, None)
 26/12/07 03:23:01 INFO BlockManagerMasterEndpoint: Registering block manager worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local:33935 with 117.0 MiB RAM, BlockManagerId(3, worker-2.svc-job-bxxxbr3ftg8fcbaaxs.terminal-web.svc.cluster.local, 33935, None)
 26/12/07 03:23:09 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after waiting maxRegisteredResourcesWaitingTime: 30000000000(ns)
+Q2 gravada em hdfs://master:9000/dados/saida/medicao/spark_10m_p4/q2

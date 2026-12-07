@@ -33,3 +33,5 @@ data_hora,framework,consulta,base,registros,paralelismo,execucao,segundos,status
 2026-12-07 03:20:28,hadoop,q2,10m,10000000,4,2,50.51,ok
 2026-12-07 03:21:22,hadoop,q2,10m,10000000,4,3,50.83,ok
 2026-12-07 03:22:30,spark,q2,10m,10000000,4,1,62.68,ok
+2026-12-07 03:23:35,spark,q2,10m,10000000,4,2,62.53,ok
+2026-12-07 03:24:41,spark,q2,10m,10000000,4,3,62.10,ok
