@@ -11,7 +11,7 @@ cd "$(dirname "$0")"
 if command -v javac >/dev/null 2>&1 && command -v jar >/dev/null 2>&1; then
     rm -rf build && mkdir build
     echo ">> javac -cp \$(hadoop classpath) -d build src/*.java"
-    javac -proc:none -cp "$(hadoop classpath)" -d build src/*.java
+    javac -encoding UTF-8 -proc:none -cp "$(hadoop classpath)" -d build src/*.java
     jar cf logs-mr.jar -C build .
     echo "OK: hadoop/logs-mr.jar gerado ($(javac -version 2>&1 | tail -1))."
 else

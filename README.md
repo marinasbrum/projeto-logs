@@ -101,7 +101,7 @@ hdfs dfs -ls -h /dados/logs
 bash hadoop/compilar.sh
 # equivale a:
 mkdir -p hadoop/build
-javac -cp "$(hadoop classpath)" -d hadoop/build hadoop/src/*.java
+javac -encoding UTF-8 -cp "$(hadoop classpath)" -d hadoop/build hadoop/src/*.java
 jar cf hadoop/logs-mr.jar -C hadoop/build .
 ```
 
