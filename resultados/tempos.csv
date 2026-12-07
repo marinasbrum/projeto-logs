@@ -1,0 +1,13 @@
+data_hora,framework,consulta,base,registros,paralelismo,execucao,segundos,status
+2026-12-07 01:35:39,hadoop,q2,10k,10000,padrao,1,31.97,ok
+2026-12-07 01:36:16,hadoop,q2,10k,10000,padrao,2,33.20,ok
+2026-12-07 01:36:52,hadoop,q2,10k,10000,padrao,3,33.11,ok
+2026-12-07 01:37:34,spark,q2,10k,10000,padrao,1,36.02,ok
+2026-12-07 01:38:16,spark,q2,10k,10000,padrao,2,37.60,ok
+2026-12-07 01:38:54,spark,q2,10k,10000,padrao,3,35.02,ok
+2026-12-07 01:39:35,hadoop,q2,1m,1000000,padrao,1,37.05,ok
+2026-12-07 01:40:14,hadoop,q2,1m,1000000,padrao,2,34.85,ok
+2026-12-07 01:40:55,hadoop,q2,1m,1000000,padrao,3,37.24,ok
+2026-12-07 01:41:37,spark,q2,1m,1000000,padrao,1,36.58,ok
+2026-12-07 01:42:18,spark,q2,1m,1000000,padrao,2,37.16,ok
+2026-12-07 01:43:00,spark,q2,1m,1000000,padrao,3,38.08,ok

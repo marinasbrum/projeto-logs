@@ -1,0 +1,7 @@
+/login,83196
+/carrinho,22099
+/index.html,214158
+/contato,14534
+/produtos,60633
+/busca,46644
+/ajuda,21678

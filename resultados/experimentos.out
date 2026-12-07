@@ -1,0 +1,18 @@
+nohup: ignoring input
+>> hadoop jar /home/aluno/projeto-logs/hadoop/logs-mr.jar Q2PorIP /dados/logs/logs_10k.csv /dados/saida/medicao/hadoop_10k_ppadrao
+hadoop | base 10k | paralelismo padrao | execução 1: 31.97 s [ok]  (log: resultados/logs_execucao/hadoop_10k_ppadrao_exec1.log)
+hadoop | base 10k | paralelismo padrao | execução 2: 33.20 s [ok]  (log: resultados/logs_execucao/hadoop_10k_ppadrao_exec2.log)
+hadoop | base 10k | paralelismo padrao | execução 3: 33.11 s [ok]  (log: resultados/logs_execucao/hadoop_10k_ppadrao_exec3.log)
+>> spark-submit --master yarn --executor-memory 512m --driver-memory 512m /home/aluno/projeto-logs/spark/consultas.py hdfs://master:9000/dados/logs/logs_10k.csv hdfs://master:9000/dados/saida/medicao/spark_10k_ppadrao --consultas q2
+spark | base 10k | paralelismo padrao | execução 1: 36.02 s [ok]  (log: resultados/logs_execucao/spark_10k_ppadrao_exec1.log)
+spark | base 10k | paralelismo padrao | execução 2: 37.60 s [ok]  (log: resultados/logs_execucao/spark_10k_ppadrao_exec2.log)
+spark | base 10k | paralelismo padrao | execução 3: 35.02 s [ok]  (log: resultados/logs_execucao/spark_10k_ppadrao_exec3.log)
+>> hadoop jar /home/aluno/projeto-logs/hadoop/logs-mr.jar Q2PorIP /dados/logs/logs_1m.csv /dados/saida/medicao/hadoop_1m_ppadrao
+hadoop | base 1m | paralelismo padrao | execução 1: 37.05 s [ok]  (log: resultados/logs_execucao/hadoop_1m_ppadrao_exec1.log)
+hadoop | base 1m | paralelismo padrao | execução 2: 34.85 s [ok]  (log: resultados/logs_execucao/hadoop_1m_ppadrao_exec2.log)
+hadoop | base 1m | paralelismo padrao | execução 3: 37.24 s [ok]  (log: resultados/logs_execucao/hadoop_1m_ppadrao_exec3.log)
+>> spark-submit --master yarn --executor-memory 512m --driver-memory 512m /home/aluno/projeto-logs/spark/consultas.py hdfs://master:9000/dados/logs/logs_1m.csv hdfs://master:9000/dados/saida/medicao/spark_1m_ppadrao --consultas q2
+spark | base 1m | paralelismo padrao | execução 1: 36.58 s [ok]  (log: resultados/logs_execucao/spark_1m_ppadrao_exec1.log)
+spark | base 1m | paralelismo padrao | execução 2: 37.16 s [ok]  (log: resultados/logs_execucao/spark_1m_ppadrao_exec2.log)
+spark | base 1m | paralelismo padrao | execução 3: 38.08 s [ok]  (log: resultados/logs_execucao/spark_1m_ppadrao_exec3.log)
+>> hadoop jar /home/aluno/projeto-logs/hadoop/logs-mr.jar Q2PorIP /dados/logs/logs_10m.csv /dados/saida/medicao/hadoop_10m_ppadrao

@@ -1,0 +1,12 @@
+### /home/aluno/projeto-logs/resultados/validacao/hadoop
+Q1: OK
+Q2: OK
+Q3: OK
+### /home/aluno/projeto-logs/resultados/validacao/spark
+Q1: OK
+Q2: OK
+Q3: OK
+Q4: OK
+Q5: OK
+
+RESULTADO: todas as consultas conferem com o gabarito
